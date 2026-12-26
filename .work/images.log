@@ -1,0 +1,13 @@
+images todo: 256 known: 1298
+IMG BLOCKED 302 -> pause 90s
+IMG BLOCKED 302 -> pause 120s
+IMG BLOCKED 302 -> pause 150s
+img 19 ok / 21 fail / 256
+img 56 ok / 24 fail / 256
+IMG BLOCKED 302 -> pause 90s
+IMG BLOCKED 302 -> pause 120s
+img 96 ok / 24 fail / 256
+img 136 ok / 24 fail / 256
+img 176 ok / 24 fail / 256
+img 216 ok / 24 fail / 256
+IMAGES DONE ok=232 fail=24

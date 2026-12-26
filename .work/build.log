@@ -1,0 +1,14 @@
+built pages: 287 errors: 0
+missing media: 1 missing internal links: 8
+[ 'https://klubnika-malina.by/assets/images/-SAM_4460-(2).jpg' ]
+[
+  '/contacts.html',
+  '/duplicate-of-video-sortov.html',
+  '/tseny.html',
+  '/prajs-list.html',
+  '/obshhij-prajs-list-na-vse-vidy-rastenij-ceny-i-nalichie.html',
+  '/duplicate-of-smorodina-kryzhovnik.-katalog.html',
+  '/malina.-katalog.html',
+  '/prajs-list-na-ezheviku,-smorodinu,-kryizhovnik,-zhimolost,-golubiku,-irgu-kanadskuyu,-klyukvu-i-funduk.html'
+]
+{ home: 1, category: 19, static: 18, product: 249 }

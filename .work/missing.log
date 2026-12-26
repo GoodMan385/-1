@@ -1,0 +1,19 @@
+to fetch: 82
+BLOCKED 302 pause 75s
+done=5 fail=0 left=77
+done=10 fail=0 left=72
+done=15 fail=0 left=67
+done=20 fail=0 left=62
+done=25 fail=0 left=56
+done=30 fail=0 left=52
+done=35 fail=0 left=46
+done=40 fail=0 left=42
+done=45 fail=0 left=36
+done=50 fail=0 left=32
+done=55 fail=0 left=27
+done=60 fail=0 left=22
+done=65 fail=0 left=16
+done=70 fail=0 left=12
+done=75 fail=0 left=6
+done=80 fail=0 left=2
+MISSING DONE ok=82 fail=0
